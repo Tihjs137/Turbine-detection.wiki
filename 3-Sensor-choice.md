@@ -1,6 +1,7 @@
 
 This chapter covers the method and reason of the sensor choice.
 
+
 ## Desired measurement values (grootheden in english)
 
 ### Sensors located on the gimball
