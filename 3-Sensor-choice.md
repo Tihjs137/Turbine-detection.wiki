@@ -1,4 +1,3 @@
-# Sensor choice
 
 This chapter covers the method and reason of the sensor choice.
 
