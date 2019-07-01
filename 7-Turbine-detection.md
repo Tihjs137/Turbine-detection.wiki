@@ -27,7 +27,7 @@ This script is used to detect turbines in images
 
 This is a step - by - step guide that enables you to build and run the turbine detection script
 
-**prerequisite Ensure cmake installed**
+**prerequisite: Ensure cmake is installed**
 
 1. Clone the github repository (html link)
 2. Delete the /build directory
