@@ -9,7 +9,11 @@ The sensors on the system are crucial to operating the autonomous inspection AUV
 * Distance measurement (For close up navigation and collision avoidance)
 
 ## Sensors located on the system
+Luckily, some of the sensors required to collect the desired data are already situated on the AUV. Namely, a GPS and an IMU. These sensors can be used to determine the AUV position and orientation, leaving only the visual input and the distance measurement.
 
+The visual input will have to come from a type of camera. The type of camera will be determined by it’s usage on the system. Since the camera needs to be able to perform a close range damage inspection and long range turbine detection, a regular CMOS camera with autofocus will therefor be the best solution. 
+
+Distance measurement can be done with a number of sensors. In the case of the autonomous inspection AUV, the maximum working range would be around 5 meter. At that range, nearly all measurement sensors would suffice. Therefor, other factors where taken in to account, being; size, weight, cost and ease of use. After selections with these requirements, the ultrasound sensor came out on top.
 
 ## UAV sensors
 
