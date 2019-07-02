@@ -1,38 +1,19 @@
 
-This chapter covers the method and reason of the sensor choice.
+#### This chapter covers the method and reason of the sensor choice.
+***
+
+## Desired data
+The sensors on the system are crucial to operating the autonomous inspection AUV. They are used to determine where to go, where the AUV is and, most importantly, for performing the inspection. The required data can thus be summed up to the following list: 
+* Position of the AUV (roll, pitch, yaw & x-y-z position)
+* Visual input (For performing inspection and determining where to go)
+* Distance measurement (For close up navigation and collision avoidance)
+
+## Sensors located on the system
 
 
-## Desired measurement values (grootheden in english)
-
-### Sensors located on the gimball
-* Ultra sound
-* Camera (CMOS)
-
-### on the AUV
-* IMU
-* etc.
+## UAV sensors
 
 ## The camera
-
-### **Requirements**
-
-Minimale oppervlak van een oneffenheid volgens SRD; 1000 mm²
-
-Voorwaarden;
-Ronde vlek met oppervlak 1000 [mm²] ⇒ Diameter van 35.68 [mm]
-Scheur met minimale verhouding 3:1 en oppervlak van 1000 [mm²] ⇒ 18.25x54.8 [mm]
-
-Noise filter met 3x3 structure 
-Margin ±2 pixels ⇒ 7x7 structure
-Maximale mm/pixel = 2.6 [mm] voor x en y
-
-Minimale WD = 1.5 [m]
-Maximale WD = 3 [m]
-
-Blad = 3.5 [m]
-Margin = ±0.2 [m]
-Minimale FoV(x) = 3.9 [m]
-
 
 ### **Comparison**
 
