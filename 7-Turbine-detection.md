@@ -59,7 +59,7 @@ The PnPSolver ( detector::locate() ) can be triggerd using a QTButton therefore 
 
 The variable:
 
-```c++ {.line-numbers}
+```c++
 //Button responese data handler
 typedef struct custom_data
 {
@@ -71,7 +71,8 @@ typedef struct custom_data
 custom_data_t;
 ```
 
-The button callback:
+### The button callback:
+This function is called when the button is pressed, the button can be viewed by pressing (CTRL + ?)
 
 ```c++
 //Button callback handler
@@ -97,7 +98,7 @@ void callbackButton(int state, void* userdata)
     pthread_mutex_unlock(&ptr->mtx);
 }
 ```
-
+### the main programm
 Moving to the main loop, we'll start of by creating a detector object and initializing the program
 
 ```c++
@@ -115,7 +116,7 @@ int main(int argc, char* argv[])
     //Are we using video or an image?
     bool video;
 ```
-
+### Fill image container
 After this part either the camera or a image file is loaded depending on the given input on startup
 
 ```c++
@@ -132,8 +133,9 @@ After this part either the camera or a image file is loaded depending on the giv
     //Store the argument in "Parm"
     string Parm = argv[1]; 
 ```
-Initilize the video.
-```c++
+### Initilize the video.
+Currently configured to use /dev/video1, can by changed by setting the deviceID variable to /dev/video **#**
+```c++ 
     //When Parm == video; init video capture
     if(Parm == (char*)"video")
     {
@@ -162,7 +164,8 @@ Initilize the video.
     }
 
 ```
-or initialize an image file.
+### initialize an image
+The image path is given on execution of the program: ./main (path)
 ```c++
     else
     {
@@ -198,7 +201,8 @@ Initialize the QTButton
     
     
 ```
-Enter the main vision loop
+### Enter the main vision loop
+In the first section the frames are refreshed each iteration of the program
 ```c++
 
     // ======= Main Vision Loop =======
@@ -222,9 +226,10 @@ Enter the main vision loop
             //read image
             frame = imread(argv[1], CV_LOAD_IMAGE_COLOR);
         }
-        
-        
-        
+```        
+### Running the vision algorithms
+`Detector::detect(cv::Mat image)` is used to extract the points of intrest on the turbine which are used by `Detector::locate(cv::Mat image, std::vector<cv::Point2d> image_points)` in order to calculate the rotation and translation vectors (these are stored as a public variable in the `Detector` class).      
+```c++        
 
         //Run the detector (detect houghlinees)
         
