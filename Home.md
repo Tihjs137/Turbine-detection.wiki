@@ -16,8 +16,8 @@ Minor project Robotic and vision
 </tr>
 <tr>
     <td>Jochem Bos</td>
-    <td>student#</td>
-    <td>email@email.com</td>
+    <td>417372</td>
+    <td>jochembosjochem@gmail.com</td>
 </tr>
 <tr>
     <td>Thijs de Jong</td>
