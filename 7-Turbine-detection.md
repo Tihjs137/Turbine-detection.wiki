@@ -59,7 +59,7 @@ The PnPSolver ( detector::locate() ) can be triggerd using a QTButton therefore 
 
 The variable:
 
-```c++
+```c++ {.line-numbers}
 //Button responese data handler
 typedef struct custom_data
 {
