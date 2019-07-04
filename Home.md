@@ -6,8 +6,8 @@ Minor project Robotic and vision
 <table>
 <tr>
     <td>Joep Tool</td>
-    <td>student#</td>
-    <td>email@email.com</td>
+    <td>406690</td>
+    <td>406690@student.saxion.nl</td>
 </tr>
 <tr>
     <td>Wouter van den Hoek</td>
