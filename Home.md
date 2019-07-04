@@ -21,8 +21,8 @@ Minor project Robotic and vision
 </tr>
 <tr>
     <td>Thijs de Jong</td>
-    <td>student#</td>
-    <td>email@email.com</td>
+    <td>473845</td>
+    <td>thijsdejong21@gmail.com</td>
 </tr>
 
 </table>
