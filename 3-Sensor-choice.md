@@ -16,11 +16,36 @@ The visual input will have to come from a type of camera. The type of camera wil
 Distance measurement can be done with a number of sensors. In the case of the autonomous inspection AUV, the maximum working range would be around 5 meter. At that range, nearly all measurement sensors would suffice. Therefor, other factors where taken in to account, being; size, weight, cost and ease of use. After selections with these requirements, the ultrasound sensor came out on top.
 
 ## UAV sensors
+As mentioned above, the UAV itself contains an IMU and a GPS. For close range navigation the IMU data can be used to steer the system over a turbine blade along the desired path. As for the GPS, it can be used to track and adjust the path towards a turbine during long range navigation.
+
+Since the specific sensor types depend on the UAV used, they will not be discussed. 
 
 
 ## The camera
 
-### **Comparison**
+### Requirements
+To overcome the issue of bringing the turbine blade in focus, a camera with autofocus will be chosen. After discussing, it was decided that either a web- or action-cam would be best suited. To then determine which specific camera would be best, the camera requirements and working conditions were constructed.
+The conditions set to the detection surface are as follows:
+
+Minimal detectible surface size = 1000 mm² 
+* Round spot with minimal surface size = Spot diameter of 35.68 mm
+* Crack with minimal length-width ratio of 3:1 and minimal surface size = 18.25x54.8 mm
+
+Noise filtering on image with 3x3 structure
+* Pixel margin of ±2 pixels = 7x7 structure
+* Maximum mm per pixel = (18.25/7) 2.6 mm per pixel
+
+The required field of view can be determined from the working distance and the size of the blade.
+
+* Minimal WD = 1.5 meter
+* Maximum WD = 3.0 meter
+* Widest part of turbine blade (with 0.2 meter margin) = 3.7 meter
+
+The minimal field of view over the x-axis should be 3.9 meter at a working distance of 3 meter. The field of view over the y-axis is not important.
+
+
+### Comparison
+
 
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>Naam:</th><th>Hoek (x-as)</th><th>Hoek (y-as)</th><th>Resolutie (x)</th><th>Resolutie (y)</th><th>FoV(x)</th><th>WD</th><th>mm/pixel (x)</th><th>FoV(y)</th><th>mm/pixel (y)</th><th>WD</th><th>FoV(x)</th><th>mm/pixel (x)</th><th>FoV(y)</th><th>mm/pixel (y)</th><th>Prijs [€]</th></tr></thead><tbody>
@@ -44,3 +69,5 @@ Distance measurement can be done with a number of sensors. In the case of the au
 The Logitech C615 camera was chosen
 
 ## Ultrasound sensor
+
+
