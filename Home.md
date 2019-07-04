@@ -11,8 +11,8 @@ Minor project Robotic and vision
 </tr>
 <tr>
     <td>Wouter van den Hoek</td>
-    <td>student#</td>
-    <td>email@email.com</td>
+    <td>421250</td>
+    <td>421250@student.saxion.nl</td>
 </tr>
 <tr>
     <td>Jochem Bos</td>
