@@ -1,1 +1,0 @@
-[FDD](https://github.com/SaxionMechatronics/MINOR-InspectionDrone/blob/master/Documents/InspectionDroneFDD.pdf)
