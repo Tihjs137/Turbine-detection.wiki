@@ -1,1 +1,0 @@
-[SRD](https://github.com/SaxionMechatronics/MINOR-InspectionDrone/blob/master/Documents/InspectionDroneSRD.pdf)
