@@ -36,4 +36,5 @@ Minor project Robotic and vision
 4. Arial navigation
 5. Turbine recognition
 6. Blade navigation
-7. Conclusions and recommidations 
+7. 2D drawings
+8. Conclusions and recommendations 
