@@ -30,12 +30,10 @@ Minor project Robotic and vision
 
 ## Table of contents
 
-1. Project description (SRD)
-2. Problem approach (FDD)
-3. Sensor choice
-4. Gimball documentation
-5. Electrical design
-6. Arial navigation
-7. Turbine recognition
-8. Blade navigation
-9. Conclusions and recommidations 
+1. Sensor choice
+2. Gimball documentation
+3. Electrical design
+4. Arial navigation
+5. Turbine recognition
+6. Blade navigation
+7. Conclusions and recommidations 
