@@ -33,7 +33,7 @@ Minor project Robotic and vision
 1. Sensor choice
 2. Gimbal documentation
 3. Electrical design
-4. Arial navigation
+4. Aerial navigation
 5. Turbine detection
 6. Blade navigation
 7. Blade tracking
