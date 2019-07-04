@@ -31,10 +31,10 @@ Minor project Robotic and vision
 ## Table of contents
 
 1. Sensor choice
-2. Gimball documentation
+2. Gimbal documentation
 3. Electrical design
 4. Arial navigation
-5. Turbine recognition
+5. Turbine detection
 6. Blade navigation
 7. Blade tracking
 8. 2D drawings
